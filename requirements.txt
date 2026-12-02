@@ -1,0 +1,9 @@
+torch
+transformers>=4.56
+accelerate
+bitsandbytes
+matplotlib
+wordfreq
+jupyter
+filelock
+python-dotenv
